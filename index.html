@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>PAGINA - UYAGUARI ERICK</title>
+
+    <script>
+        function mostrar(tab) {
+            document.getElementById("p1").style.display = "none";
+            document.getElementById("p2").style.display = "none";
+
+            document.getElementById(tab).style.display = "block";
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>EXAMEN INTERCICLO PRACTICO</h2>
+    <h2>ERICK UYAGUARI</h2>
+
+    <!-- Botones de pestañas -->
+    <button onclick="mostrar('p1')">Pestaña 1</button>
+    <button onclick="mostrar('p2')">Pestaña 2</button>
+
+    <hr>
+
+    <!-- PESTAÑA 1 -->
+    <div id="p1" style="display: block;">
+        <h2>¿Qué es Cloud Computing?</h2>
+        <p>Es el uso de recursos y servicios a través de internet.</p>
+        <img src="img/cloud.png" width="200">
+
+        <h3>¿Qué es SaaS, PaaS e IaaS?</h3>
+        <p>SaaS: Programas que se usan por internet.</p>
+        <p>PaaS: Plataforma para crear aplicaciones.</p>
+        <p>IaaS: Infraestructura virtual como servidores.</p>
+        <img src="img/saas.png" width="200">
+
+        <h3>¿Qué es Virtualización?</h3>
+        <p>Es crear versiones virtuales de sistemas o hardware.</p>
+        <img src="img/virtual.png" width="200">
+
+        <h3>¿Qué es Docker?</h3>
+        <p>Es una herramienta para crear y ejecutar contenedores.</p>
+        <img src="img/docker.png" width="200">
+    </div>
+
+    <!-- PESTAÑA 2 -->
+    <div id="p2" style="display: none;">
+        <h2>Anydesk</h2>
+        <p>Programa para acceso remoto.</p>
+        <img src="img/anydesk.png" width="200">
+
+        <h2>TeamViewer</h2>
+        <p>Herramienta para control remoto y soporte técnico.</p>
+        <img src="img/teamviewer.png" width="200">
+    </div>
+
+</body>
+</html>
